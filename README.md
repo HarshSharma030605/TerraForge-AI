@@ -103,21 +103,6 @@ Navigate to `http://localhost:3000` to view the app.
 3. **Visualization:** Toggle between **2D** (Topological) and **3D** (Isometric) views using the buttons in the top header.
 4. **Export:** Hover over the map area to see export buttons for saving images or JSON configs.
 
-## 📂 Project Structure
-
-TerraForge/
-├── components/          # React UI Components
-│   ├── ControlPanel.tsx     # Sliders and Inputs
-│   ├── GeminiContext.tsx    # AI Interface
-│   └── TerrainVisualizer.tsx # Canvas Rendering Logic
-├── services/            # External API Services
-│   └── geminiService.ts     # Google GenAI Integration
-├── utils/               # Helper Functions
-│   └── perlin.ts            # Custom Noise Algorithms
-├── types.ts             # TypeScript Interfaces
-└── App.tsx              # Main Application Entry
-
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
