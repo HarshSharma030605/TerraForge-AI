@@ -1,7 +1,4 @@
-<div align="center">
-  <img width="1200" height="475" alt="TerraForge AI Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-
-  # TerraForge AI
+ # TerraForge AI
   
   **Context-Aware Procedural Terrain Generator powered by Google Gemini 2.5**
   
@@ -70,10 +67,9 @@ Follow these steps to run TerraForge AI locally.
    git clone [https://github.com/yourusername/terraforge-ai.git](https://github.com/yourusername/terraforge-ai.git)
    cd terraforge-ai
 
-```
 
 2. **Install dependencies**
-```bash
+```
 npm install
 
 ```
