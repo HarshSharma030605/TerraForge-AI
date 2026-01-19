@@ -1,8 +1,3 @@
-Here is a comprehensive, professional `README.md` file for your project. I have preserved the banner image from your original file and expanded the sections to include installation instructions, features, and technical details based on your code.
-
-You can copy and paste this directly into your `README.md` file.
-
-```markdown
 <div align="center">
   <img width="1200" height="475" alt="TerraForge AI Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 
