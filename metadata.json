@@ -1,0 +1,5 @@
+{
+  "name": "TerraForge AI",
+  "description": "A professional context-aware terrain generator combining Perlin noise efficiency with Gemini AI context understanding.",
+  "requestFramePermissions": []
+}
